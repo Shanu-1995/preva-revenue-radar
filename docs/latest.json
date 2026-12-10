@@ -1,21 +1,21 @@
 {
   "brand": "PREVA Kitchen",
-  "timestamp_utc": "2026-12-08T23:53:39.588453+00:00",
+  "timestamp_utc": "2026-12-10T03:54:37.513634+00:00",
   "sources": [
     {
       "name": "Website",
       "url": "https://prevakitchen.com/",
       "kind": "owned",
       "status": "ok",
-      "hash": "9759dab9c56a1b365eb7f06af95167a2ddf8cca0c4d4f295e890751e85afc00a",
-      "length": 2933,
+      "hash": "1e2437fcea16f7e191fdadc347ac7696a29ae9f907ae29bf4bfe31968df08053",
+      "length": 2934,
       "excerpt": "Preva Kitchen | Restaurant in Redford Township, MI Preva Kitchen \u2014 Fresh flavor, made in Redford Delivery \u2022 Catering PREVA KITCHEN Menu Blog Careers Contact Us Order Online VIEW MENU Open menu Preva Kitchen \u2013 Restaurant in Redford Township, MI Good Food Good Mood Preva Kitchen serves chef-driven comfort food, signature",
       "signals": [
         "$15.50",
         "$16.50",
         "$23.50"
       ],
-      "change": "unchanged"
+      "change": "changed"
     },
     {
       "name": "DoorDash",
