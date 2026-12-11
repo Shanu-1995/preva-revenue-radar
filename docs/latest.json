@@ -1,6 +1,6 @@
 {
   "brand": "PREVA Kitchen",
-  "timestamp_utc": "2026-12-10T03:54:37.513634+00:00",
+  "timestamp_utc": "2026-12-11T06:22:41.905232+00:00",
   "sources": [
     {
       "name": "Website",
@@ -15,7 +15,7 @@
         "$16.50",
         "$23.50"
       ],
-      "change": "changed"
+      "change": "unchanged"
     },
     {
       "name": "DoorDash",
